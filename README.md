@@ -13,11 +13,11 @@ The current version is on the [Releases page](https://github.com/hexcal-official
 | macOS (Apple silicon) | `Hexcal_<version>_aarch64.dmg` |
 | Windows 10 / 11, x64 (beta) | `Hexcal_<version>_x64-setup.exe` |
 
-Version 1.0.3:
+Version 1.0.4:
 
-- macOS: [Hexcal_1.0.3_aarch64.dmg](https://github.com/hexcal-official/studio-releases/releases/download/v1.0.3/Hexcal_1.0.3_aarch64.dmg)
-- Windows (beta): [Hexcal_1.0.3_x64-setup.exe](https://github.com/hexcal-official/studio-releases/releases/download/v1.0.3/Hexcal_1.0.3_x64-setup.exe)
-- Checksums: [SHA256SUMS](https://github.com/hexcal-official/studio-releases/releases/download/v1.0.3/SHA256SUMS)
+- macOS: [Hexcal_1.0.4_aarch64.dmg](https://github.com/hexcal-official/studio-releases/releases/download/v1.0.4/Hexcal_1.0.4_aarch64.dmg)
+- Windows (beta): [Hexcal_1.0.4_x64-setup.exe](https://github.com/hexcal-official/studio-releases/releases/download/v1.0.4/Hexcal_1.0.4_x64-setup.exe)
+- Checksums: [SHA256SUMS](https://github.com/hexcal-official/studio-releases/releases/download/v1.0.4/SHA256SUMS)
 
 The other files in a release (`.app.tar.gz`, `latest.json`) are used by the app's built-in updater. You don't need to download them.
 
@@ -30,7 +30,7 @@ The other files in a release (`.app.tar.gz`, `latest.json`) are used by the app'
 
 The Mac app is signed by Hexcal but has not been notarized by Apple yet, so macOS blocks it the first time you open it. You only need to do this once.
 
-1. Open `Hexcal_1.0.3_aarch64.dmg` and drag **Hexcal** to **Applications**.
+1. Open `Hexcal_1.0.4_aarch64.dmg` and drag **Hexcal** to **Applications**.
 2. Open **Hexcal** from Applications. macOS shows an alert that it could not verify the app. Click **Done** (not Move to Trash).
 3. Open **System Settings** > **Privacy & Security** and scroll down to **Security**. Next to the message that Hexcal was blocked, click **Open Anyway**. The button appears for about an hour after you try to open the app.
 4. If asked, enter your login password (or use Touch ID). If the warning appears again, click **Open**.
@@ -53,8 +53,8 @@ When you first use a feature that needs it, macOS asks for permission, or asks y
 
 The Windows installer is not code-signed yet, so Microsoft Defender SmartScreen may stop it.
 
-1. Run `Hexcal_1.0.3_x64-setup.exe`.
-2. If you see **Windows protected your PC**, click **More info**, check that the app name is `Hexcal_1.0.3_x64-setup.exe`, then click **Run anyway**.
+1. Run `Hexcal_1.0.4_x64-setup.exe`.
+2. If you see **Windows protected your PC**, click **More info**, check that the app name is `Hexcal_1.0.4_x64-setup.exe`, then click **Run anyway**.
 3. Follow the installer. Hexcal installs for the current user. Windows asks for administrator approval to add a firewall rule for Hexcal that applies to **private** networks only; approve it so your devices can reach Hexcal over your network.
 4. Windows may ask for Location access while you set up a device, so Hexcal can list nearby Wi-Fi networks.
 
@@ -65,13 +65,13 @@ Each release has a `SHA256SUMS` file. Compare the checksum of the file you downl
 macOS (Terminal):
 
 ```sh
-shasum -a 256 ~/Downloads/Hexcal_1.0.3_aarch64.dmg
+shasum -a 256 ~/Downloads/Hexcal_1.0.4_aarch64.dmg
 ```
 
 Windows (PowerShell):
 
 ```powershell
-Get-FileHash $env:USERPROFILE\Downloads\Hexcal_1.0.3_x64-setup.exe -Algorithm SHA256
+Get-FileHash $env:USERPROFILE\Downloads\Hexcal_1.0.4_x64-setup.exe -Algorithm SHA256
 ```
 
 The two values must match exactly (Windows prints the value in upper case; the letters are the same). If they don't, delete the file and download it again.
